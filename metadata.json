@@ -1,0 +1,6 @@
+{
+  "name": "Sala Academy",
+  "description": "វេទិកាសិក្សាអនឡាញដូច Udemy សម្រាប់ការលក់វគ្គសិក្សា វិញ្ញាបនបត្រ និងការជជែកពិភាក្សារវាងសិស្សនិងគ្រូ។",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
